@@ -1,0 +1,16 @@
+{
+  "name": "free-games",
+  "version": "1.0.0",
+  "description": "Discord bot that announces free PC games on Epic and Steam",
+  "author": "cankulyas",
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=22.18" },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env src/index.ts",
+    "typecheck": "tsc",
+    "test": "node --test test/*.test.ts"
+  },
+  "dependencies": { "discord.js": "14.29.0" },
+  "devDependencies": { "@types/node": "22.20.8", "typescript": "7.1.2" }
+}
